@@ -1,0 +1,95 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    font-family: Arial, Helvetica, sans-serif;  
+    background-color: rgb(141, 165, 208);
+}
+#card{
+height: 220px;
+width: 400px;
+background-color: burlywood;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 0 10px black;
+}
+#card .outer{
+    height: 15px;
+    width: 100%;
+    border-radius: 10px;
+    background-color: rgb(221, 221, 221);
+}
+#card .outer .inner{
+    height: 15px;
+    border-radius: 10px;
+
+}
+#card .bottom {
+     display: flex;
+     justify-content: space-between;
+     margin-top: 10px;
+
+}
+#card .bottom button{
+      padding: 10px 20px;
+      border-radius: 10px;
+        background-color: #000000;
+        color: aliceblue;
+}
+#card .bottom button:active{
+        scale: 0.95;
+}
+#card .bottom h2{
+    font-size: 30px;
+    font-weight: 1000;
+}
+#card p{
+    margin-top: 5%;
+}
+#card .first {
+display: flex;
+justify-content: space-between;
+margin-top: 10px;
+}
+.allbtn{
+    border-radius: 5px;
+    background-color: transparent;
+    border: none;
+
+}
+#btn1{
+    padding: 3px 45px;
+
+}
+#btn2{
+    padding: 3px 70px;
+
+}
+#btn3{
+    padding: 3px 45px;
+
+}
+#btn4{
+    padding: 3px 50px;
+
+}
+.allbtn:active{
+    scale: 0.95;
+}
+#card .second {
+display: flex;
+justify-content: space-between;
+margin-top: 10px;
+
+}
